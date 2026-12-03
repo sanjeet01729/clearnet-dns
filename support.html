@@ -25,30 +25,39 @@
   <main>
     <div class="container">
       <h1>Support</h1>
-      <p class="meta">Help &amp; Frequently Asked Questions</p>
+      <p class="meta">Help, Troubleshooting &amp; Contact</p>
 
       <div class="doc-card">
         <section class="doc-section">
           <h2>Why does Android ask for VPN permission?</h2>
           <p>
-            Android requires a local VPN connection so ClearNet DNS can inspect DNS lookups on your
-            device without root access. Your traffic is not sent to a remote VPN server.
+            Android requires a local <code>VpnService</code> connection so ClearNet DNS can inspect
+            DNS lookups on your device without root access. Only DNS queries enter the local tunnel;
+            your browsing traffic is never sent to a remote VPN server.
           </p>
         </section>
 
         <section class="doc-section">
-          <h2>A website or app isn't loading</h2>
+          <h2>A website or app isn't loading properly</h2>
           <p>
-            Open the <strong>Activity</strong> tab, tap the blocked domain, or add it to your
-            <strong>Allowed</strong> list in the <strong>Rules</strong> tab.
+            If a domain you need was blocked by a filter list, open the <strong>Activity</strong>
+            tab, tap the domain to allow it, or add it manually under <strong>Rules → Allowed</strong>.
+          </p>
+        </section>
+
+        <section class="doc-section">
+          <h2>Can I use another VPN at the same time?</h2>
+          <p>
+            No. Android only allows one active VPN service at a time. Enabling another VPN app will
+            automatically pause ClearNet DNS.
           </p>
         </section>
 
         <section class="doc-section">
           <h2>Contact Support</h2>
           <p>
-            Email us at <a href="mailto:support@clearnetdns.example">support@clearnetdns.example</a>
-            or open an issue on GitHub.
+            Need help or want to report a broken domain? Email us at
+            <a href="mailto:sanjeetkumar01729@gmail.com">sanjeetkumar01729@gmail.com</a>.
           </p>
         </section>
       </div>
@@ -57,11 +66,11 @@
 
   <footer>
     <div class="container footer-wrap">
-      <span>&copy; 2026 ClearNet DNS</span>
+      <span>&copy; 2026 ClearNet DNS (com.dnshub)</span>
       <div class="footer-links">
         <a href="index.html">Home</a>
         <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms.html">Terms</a>
+        <a href="terms.html">Terms of Service</a>
       </div>
     </div>
   </footer>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ClearNet DNS — On-Device DNS Privacy &amp; Ad Protection</title>
+  <title>ClearNet DNS (DnsHub) — On-Device Android DNS Protection</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -24,28 +24,94 @@
 
   <main>
     <div class="container">
-      <section class="hero">
-        <span class="badge">Android · On-Device DNS Filtering</span>
-        <h1>Private, cleaner browsing without compromises.</h1>
-        <p class="lead">
-          ClearNet DNS (DnsHub) uses a local on-device VPN to filter unwanted ads,
-          trackers, and malicious domains without sending your traffic to a remote VPN server.
-        </p>
-        <a class="btn" href="privacy-policy.html">Read Privacy Policy</a>
+      <section class="hero-grid">
+        <div>
+          <span class="badge">Android · Package: com.dnshub</span>
+          <h1>Block ads, trackers &amp; threats right on your phone.</h1>
+          <p class="lead">
+            ClearNet DNS (DnsHub) filters unwanted domain lookups locally using Android's
+            on-device VPN interface—giving you faster pages, fewer ads in apps and games,
+            and stronger privacy without routing your traffic through a remote VPN server.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="privacy-policy.html">Privacy Policy</a>
+            <a class="btn-secondary" href="support.html">How It Works</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img
+            src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=900&q=80"
+            alt="Mobile security and clean network protection"
+          />
+        </div>
       </section>
+
+      <h2 class="section-heading">Why use ClearNet DNS?</h2>
+      <p class="section-sub">
+        Built for everyday Android users who want quiet, fast protection without draining battery.
+      </p>
 
       <section class="grid">
         <div class="card">
-          <h2>On-Device Filtering</h2>
-          <p>DNS lookups are checked locally on your phone with zero account required.</p>
+          <h3>Fewer Ads Across Apps &amp; Games</h3>
+          <p>
+            Stops known advertising domains at the DNS level before ad banners and pop-ups even
+            begin downloading, making apps and web pages load cleaner and faster.
+          </p>
         </div>
         <div class="card">
-          <h2>Custom Rules</h2>
-          <p>Allow or block specific websites anytime with your own custom rules.</p>
+          <h3>Tracker &amp; Analytics Blocking</h3>
+          <p>
+            Prevents background telemetry and cross-app analytics SDKs from quietly reporting
+            your device activity while you browse or use installed apps.
+          </p>
         </div>
         <div class="card">
-          <h2>Your Choice of DNS</h2>
-          <p>Switch between AdGuard DNS, Cloudflare, Quad9, CleanBrowsing, or a custom IP.</p>
+          <h3>Malware &amp; Phishing Defense</h3>
+          <p>
+            Blocks lookups to known malicious hosts, phishing pages, and crypto-mining domains
+            using regularly updated community threat intelligence feeds.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Optional Family &amp; Adult Filter</h3>
+          <p>
+            Enable adult-content DNS filtering with one toggle, or pair it with AdGuard Family
+            and Cloudflare for Families upstream resolvers.
+          </p>
+        </div>
+        <div class="card">
+          <h3>IPv4 &amp; IPv6 Leak Protection</h3>
+          <p>
+            Captures both IPv4 and IPv6 DNS requests inside the local tunnel so apps cannot
+            silently bypass your filtering rules over IPv6.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Ultra-Low Battery Impact</h3>
+          <p>
+            Only lightweight DNS lookups pass through the local filter. Heavy video, downloads,
+            and regular app data stay directly on your Wi-Fi or cellular connection.
+          </p>
+        </div>
+      </section>
+
+      <section class="feature-split">
+        <img
+          src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=80"
+          alt="Smartphone privacy control"
+        />
+        <div>
+          <h2>Full control over every domain</h2>
+          <p>
+            Inspect live DNS activity on your device, see which domains were allowed or blocked
+            over the last 7 days, and customize your rules in one tap.
+          </p>
+          <ul class="feature-list">
+            <li>Switch between AdGuard DNS, Cloudflare, Quad9, CleanBrowsing, or a Custom IP</li>
+            <li>One-tap Allowlist and Blocklist overrides for any website</li>
+            <li>No account, no sign-up, and no remote browsing history database</li>
+          </ul>
         </div>
       </section>
     </div>
@@ -53,10 +119,10 @@
 
   <footer>
     <div class="container footer-wrap">
-      <span>&copy; 2026 ClearNet DNS</span>
+      <span>&copy; 2026 ClearNet DNS (com.dnshub)</span>
       <div class="footer-links">
         <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms.html">Terms</a>
+        <a href="terms.html">Terms of Service</a>
         <a href="support.html">Support</a>
       </div>
     </div>
